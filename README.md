@@ -6,7 +6,7 @@
 
 | Proje | Açıklama | Teknolojiler |
 |---|---|---|
-| 🌸 [**Beyzence**](https://beyzence.vercel.app) | Kendi parfüm markam için e-ticaret sitesi; uygulama olarak yüklenebilir (PWA), anlık bildirimler, sepet hatırlatma ve kampanya bildirimleri | JavaScript, PWA, OneSignal, Vercel |
+| 🌸 [**Beyzence**](https://beyzence.com) | Kendi parfüm markam için e-ticaret sitesi; uygulama olarak yüklenebilir (PWA), anlık bildirimler, sepet hatırlatma ve kampanya bildirimleri | JavaScript, PWA, OneSignal, Vercel |
 | 📡 **GESK IoT Sensör İzleme** | Sensör → MQTT → Backend → Veritabanı → Dashboard → Alarm zincirini uçtan uca gösteren canlı izleme sistemi (staj projesi) | ESP32, MQTT, Node.js, Express, PostgreSQL, Prisma, React, Socket.IO |
 
 ## 🛠️ Kullandığım Teknolojiler
@@ -15,4 +15,4 @@
 
 ## 📫 İletişim
 
-[![Gmail](https://img.shields.io/badge/Gmail-beyza.nur.ydn3452%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:beyza.nur.ydn3452@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Beyza%20Nur%20Ayd%C4%B1n-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/beyza-nur-ayd%C4%B1n-7533131b5/) [![Beyzence](https://img.shields.io/badge/Web-beyzence.vercel.app-000000?style=flat&logo=vercel&logoColor=white)](https://beyzence.vercel.app)
+[![Gmail](https://img.shields.io/badge/Gmail-beyza.nur.ydn3452%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:beyza.nur.ydn3452@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Beyza%20Nur%20Ayd%C4%B1n-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/beyza-nur-ayd%C4%B1n-7533131b5/) [![Beyzence](https://img.shields.io/badge/Web-beyzence.com-000000?style=flat&logo=googlechrome&logoColor=white)](https://beyzence.com)
